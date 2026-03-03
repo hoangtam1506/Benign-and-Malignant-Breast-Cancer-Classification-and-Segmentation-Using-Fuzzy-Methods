@@ -1,0 +1,44 @@
+Rule 1: If feature_13 >= -2.769054 AND feature_189 <= 0.388679 AND feature_254 >= 0.370445 AND feature_180 <= -0.085201 AND feature_31 >= -0.353784 AND feature_374 >= -0.074123 AND feature_170 <= 2.332747 AND feature_307 >= -1.639286, then class = 0
+Rule 2: If feature_14 <= -1.571163 AND feature_272 <= -0.234635 AND feature_103 <= -1.555267 AND feature_155 >= 0.600437, then class = 0
+Rule 3: If feature_221 <= -0.175346 AND feature_123 >= -0.611761 AND feature_347 <= -0.429163 AND feature_158 >= -0.453314 AND feature_387 <= 0.55062 AND feature_192 >= -0.70121 AND feature_174 <= 1.037665 AND feature_3 >= -15.839574, then class = 0
+Rule 4: If feature_402 >= 0.144558 AND feature_394 <= -0.905809 AND feature_365 <= 0.162975 AND feature_133 <= -0.217288 AND feature_119 <= 1.130746 AND feature_107 <= 1.478461, then class = 0
+Rule 5: If feature_315 >= 0.718623 AND feature_338 >= 0.13453 AND feature_74 <= -0.176277 AND feature_105 <= -0.101147 AND feature_0 <= 16.645267, then class = 0
+Rule 6: If feature_369 <= 0.06845 AND feature_329 <= -0.102795 AND feature_289 <= -0.364594 AND feature_200 >= 0.821453 AND feature_118 <= 2.085023 AND feature_173 <= 2.588273 AND feature_44 >= -2.512094, then class = 0
+Rule 7: If feature_357 <= -0.117597 AND feature_270 >= 0.329312 AND feature_248 <= -0.250888 AND feature_150 >= 0.417405 AND feature_275 <= 0.314814 AND feature_126 <= 1.866532, then class = 0
+Rule 8: If feature_180 >= 0.244824 AND feature_352 <= -0.088796 AND feature_203 <= -0.531648 AND feature_298 <= -0.714787 AND feature_359 >= -0.408276, then class = 0
+Rule 9: If feature_236 >= 0.066159 AND feature_363 >= -0.072328 AND feature_200 <= 0.178275 AND feature_271 <= -0.929949 AND feature_117 <= -0.853954 AND feature_177 >= -1.152534, then class = 0
+Rule 10: If feature_251 >= 0.85718 AND feature_22 <= -0.295761 AND feature_269 <= 0.650628 AND feature_243 <= 0.378155 AND feature_233 <= 0.385617 AND feature_279 >= -0.045598 AND feature_125 <= 2.115754, then class = 0
+Rule 11: If feature_122 >= 0.78408 AND feature_163 >= 0.359966 AND feature_101 >= 0.161687 AND feature_97 >= 0.626188 AND feature_136 >= 0.482021 AND feature_69 >= -3.222127, then class = 0
+Rule 12: If feature_4 <= -1.866157 AND feature_17 >= 1.318626 AND feature_264 <= -0.617752 AND feature_239 >= 0.252332 AND feature_6 >= -2.799063, then class = 0
+Rule 13: If feature_193 >= 0.089763 AND feature_289 <= -0.136413 AND feature_221 <= -0.178315 AND feature_26 >= -0.093251 AND feature_351 >= 0.00794 AND feature_233 >= -0.37925, then class = 0
+Rule 14: If feature_369 <= 0.063639 AND feature_167 <= -0.600964 AND feature_327 <= -0.344569 AND feature_274 >= 0.3822 AND feature_57 >= -0.649832, then class = 0
+Rule 15: If feature_353 >= 0.127008 AND feature_3 <= -7.743857 AND feature_158 >= -0.077338 AND feature_150 <= -1.083457 AND feature_57 <= -0.519079, then class = 0
+Rule 16: If feature_368 >= 0.386655 AND feature_229 >= 0.203537 AND feature_122 >= 0.063798 AND feature_148 >= -0.380698 AND feature_210 >= 0.214895 AND feature_6 >= -9.334423, then class = 0
+Rule 17: If feature_307 <= -0.751372 AND feature_318 <= 0.183531 AND feature_369 <= 0.024741 AND feature_246 >= 0.65255 AND feature_356 >= 0.180199, then class = 0
+Rule 18: If feature_315 >= 0.33546 AND feature_259 <= 0.282856 AND feature_132 <= -1.151218 AND feature_288 >= 0.452106 AND feature_242 <= 0.505817, then class = 0
+Rule 19: If feature_1 <= -4.637338 AND feature_5 >= 1.39949 AND feature_146 >= 0.747273 AND feature_13 <= -2.332799 AND feature_103 >= -0.238953, then class = 1
+Rule 20: If feature_1 <= -4.637333 AND feature_152 <= -0.293145 AND feature_131 <= 0.338133 AND feature_175 >= 0.004646 AND feature_171 <= 0.285507 AND feature_326 <= 0.591222, then class = 1
+Rule 21: If feature_2 <= -1.778298 AND feature_5 >= -3.663909 AND feature_315 >= 0.299704 AND feature_299 <= 0.231397 AND feature_192 <= -0.363831 AND feature_340 >= -0.985855, then class = 1
+Rule 22: If feature_10 >= 1.710023 AND feature_263 <= -0.305528 AND feature_325 >= 0.368118 AND feature_162 >= 0.315791 AND feature_68 <= 3.154377, then class = 1
+Rule 23: If feature_1 <= -4.204919 AND feature_6 <= -1.564041 AND feature_104 >= 0.660423 AND feature_272 >= 0.171647 AND feature_55 >= -4.643029, then class = 1
+Rule 24: If feature_240 >= 0.450072 AND feature_33 <= -2.378192 AND feature_56 >= 0.141834 AND feature_314 <= -0.337249, then class = 1
+Rule 25: If feature_14 >= 4.731283 AND feature_247 <= -0.747802 AND feature_110 >= -0.291928 AND feature_47 >= -3.650325, then class = 1
+Rule 26: If feature_10 >= 1.669635 AND feature_369 >= 0.686578 AND feature_205 >= -0.445531 AND feature_346 <= 0.800046, then class = 1
+Rule 27: If feature_241 <= -0.37717 AND feature_213 >= 0.409534 AND feature_343 <= -0.090446 AND feature_212 <= 0.000039 AND feature_144 >= -1.063176 AND feature_34 >= -7.659039, then class = 1
+Rule 28: If feature_173 >= 0.685415 AND feature_212 >= 0.928024 AND feature_5 >= -1.962177 AND feature_55 >= 0.910716, then class = 1
+Rule 29: If feature_64 >= 1.185496 AND feature_65 >= 1.831312 AND feature_37 >= 2.049363 AND feature_113 <= 0.020665, then class = 1
+Rule 30: If feature_18 <= -4.070723 AND feature_188 <= -1.502333 AND feature_70 >= 1.17717, then class = 1
+Rule 31: If feature_143 >= 0.557219 AND feature_390 >= 0.231568 AND feature_9 >= 5.173937 AND feature_44 >= -1.033032 AND feature_126 <= 0.391638, then class = 1
+Rule 32: If feature_14 >= 4.651724 AND feature_93 >= 0.158796 AND feature_260 <= 0.496543 AND feature_14 <= 8.118978 AND feature_253 >= -0.30366, then class = 1
+Rule 33: If feature_240 >= 0.462618 AND feature_365 <= -0.526489 AND feature_356 >= -0.094216 AND feature_141 <= 0.931294 AND feature_25 >= -3.764091, then class = 1
+Rule 34: If feature_10 >= 1.730097 AND feature_41 >= 5.164586 AND feature_206 <= 0.243279 AND feature_193 <= -0.069645, then class = 1
+Rule 35: If feature_152 <= -1.129602 AND feature_268 <= -2.022728 AND feature_38 >= -2.102133, then class = 1
+Rule 36: If feature_152 <= -0.358243 AND feature_173 >= 0.212864 AND feature_384 <= -0.71019 AND feature_346 >= -0.911564 AND feature_201 <= 0.601369, then class = 1
+Rule 37: If feature_1 <= -3.926526 AND feature_365 >= -0.159738 AND feature_152 <= -0.540855 AND feature_18 >= 3.147386 AND feature_302 >= 0.056341, then class = 1
+Rule 38: If feature_193 >= 0.986862 AND feature_365 >= 0.79379 AND feature_73 <= 0.027404 AND feature_1 <= 1.536177, then class = 1
+Rule 39: If feature_10 <= -27.497604 AND feature_307 <= -0.122613, then class = 1
+Rule 40: If feature_139 >= 0.329619 AND feature_118 <= -0.698543 AND feature_139 <= 0.663414 AND feature_60 <= -1.913592, then class = 1
+Rule 41: If feature_367 <= -0.177051 AND feature_193 >= 0.857222 AND feature_153 >= 1.105746 AND feature_153 <= 2.311517, then class = 1
+Rule 42: If feature_372 >= 0.670588 AND feature_123 >= -0.31803 AND feature_115 <= -1.253701 AND feature_196 >= 0.031137, then class = 1
+Rule 43: If feature_10 >= 1.710023 AND feature_234 >= 0.125292 AND feature_317 <= -0.299676 AND feature_23 >= 0.149888 AND feature_9 <= 5.152686, then class = 1
+Rule 44: If feature_325 <= -0.427231 AND feature_30 <= -9.245857, then class = 1
